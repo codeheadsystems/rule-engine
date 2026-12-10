@@ -14,5 +14,5 @@ dependencies {
      * from gradle/libs.versions.toml because the version catalog is not visible to buildSrc's own
      * build script; if one moves, move both.
      */
-    implementation("me.champeau.jmh:jmh-gradle-plugin:0.7.3")
+    implementation("me.champeau.jmh:jmh-gradle-plugin:0.7.4")
 }
