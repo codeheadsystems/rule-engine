@@ -1,6 +1,6 @@
 [versions]
 assertj = "3.27.7"
-jackson = "3.3.0"
+jackson = "3.3.1"
 jmh = "1.37"
 re2j = "1.9"
 jmh-plugin = "0.7.4"
